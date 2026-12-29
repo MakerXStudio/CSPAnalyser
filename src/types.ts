@@ -1,12 +1,7 @@
 // ── Enums ──────────────────────────────────────────────────────────────────
 
 export type SessionStatus =
-  | 'created'
-  | 'authenticating'
-  | 'crawling'
-  | 'analyzing'
-  | 'complete'
-  | 'failed';
+  'created' | 'authenticating' | 'crawling' | 'analyzing' | 'complete' | 'failed';
 
 export type SessionMode = 'local';
 

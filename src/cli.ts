@@ -399,7 +399,7 @@ export function parseCliArgs(argv: string[]): ParsedArgs {
   // setup and start take no positional args; sessions may take --all
   if (command === 'setup' || command === 'sessions' || command === 'start') {
     return {
-      command: command as Command,
+      command: command,
       depth: 1,
       maxPages: 10,
       strictness: 'moderate',
